@@ -1,0 +1,10 @@
+window,alignment,channel,tier,percentile,feature,months,mechanism,strength,weeks,scale,old,new,count,wins,trim
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,4,0.97,0.1734305196738218,0.15437524605467368,6,6,0.011335687316008355
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,4,1.0,0.1850406134543546,0.1606331643493412,6,6,0.013323711733362512
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,4,1.03,0.20156787339427354,0.17822185383677655,6,5,0.011032943554363184
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,8,0.97,0.1862626686547665,0.17599247618499791,6,5,0.0002960340334708239
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,8,1.0,0.18796035467182337,0.176280903283503,6,5,0.001942625875076362
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,8,1.03,0.1935991653119781,0.18086777939492205,6,5,0.0030532311319578093
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,12,0.97,0.20587722185770008,0.20423810421743305,6,4,-0.012537268144281716
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,12,1.0,0.20302690436556933,0.2002454682653949,6,4,-0.011287582555596365
+second_pair,adjacent,tftocard_amt,large,0.95,amount,6,level,0.5,12,1.03,0.20411771149653637,0.20055128132627068,6,4,-0.010573883551635133
